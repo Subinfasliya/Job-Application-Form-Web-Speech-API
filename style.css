@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(90deg, rgba(26, 117, 150, 1) 0%, rgba(19, 120, 148, 1) 52%, rgba(12, 63, 79, 1) 100%);
+
+}
+
+.form-container {
+    background-color: #0A2B33;
+    max-width: 700px;
+    box-shadow: 4px 13px 42px 0px rgba(0, 0, 0, 0.75);
+}
